@@ -1,0 +1,1 @@
+This is a STARTER wrapper for GitHub APK. It does NOT contain a copy of the game. Put your published game URL in www/index.html where it says REPLACE_WITH_YOUR_GAME_URL, then push to GitHub. Actions will build APK with Java 21 / Node 24.
